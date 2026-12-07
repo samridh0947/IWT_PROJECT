@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monster Energy | Flavour Gallery</title>
+  <link rel="stylesheet" href="monster.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">MONSTER<span style="color:white">.</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#flavours">Flavours</a>
+      <a href="racing.html">Racing</a>
+      <a href="monster-jam.html">Monster Jam</a>
+      <a href="#events">Events</a>
+      <a href="#customize">Customise</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">Explore the flavour range</div>
+      <h1>Unleash the <span>Beast</span></h1>
+      <p>A student-made showcase of popular Monster Energy flavours, with a bold dark theme, product cards and responsive design.</p>
+      <a class="hero-button" href="#flavours">Explore Flavours</a>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="flavours">
+      <div class="section-heading">
+        <small>Find your flavour</small>
+        <h2>Popular Flavours</h2>
+        <p>A small gallery of well-known varieties.</p>
+      </div>
+
+      <div class="flavour-grid">
+        <article class="card"><div class="card-image product-photo"><img src="https://web-assests.monsterenergy.com/mnst/c30f9c6d-f0f9-4ebd-92d7-a3ccb6a1e6d5.png" alt="Monster Energy Vanilla Shot can" loading="lazy"></div><div class="card-info"><span class="tag">Fan favorite</span><h3>Vanilla Shot</h3><p>A smooth vanilla flavor from Monster’s coffee + energy lineup.</p><div class="price">Featured <small>*availability varies</small></div></div></article>
+        <article class="card"><div class="card-image product-photo"><img src="https://web-assests.monsterenergy.com/mnst/3f5057dd-1559-4d97-9cbd-d580965b8ebc.png" alt="Monster Ultra Zero Ultra white can" loading="lazy"></div><div class="card-info"><span class="tag">Fan favorite · zero sugar</span><h3>Ultra Zero</h3><p>A crisp, light citrus profile from the Ultra range.</p><div class="price">Featured <small>*availability varies</small></div></div></article>
+        <article class="card"><div class="card-image product-photo"><img src="https://web-assests.monsterenergy.com/mnst/27dc2a2c-7e55-4f9d-be19-38e150da7614.png" alt="Monster Energy Zero Sugar can" loading="lazy"></div><div class="card-info"><span class="tag">Fan favorite</span><h3>Zero Sugar</h3><p>The classic Monster Energy profile with a zero-sugar formula.</p><div class="price">Featured <small>*availability varies</small></div></div></article>
+        <article class="card"><div class="card-image product-photo"><img src="https://web-assests.monsterenergy.com/mnst/dbe330b6-db15-41a8-8bf1-f1ec81e4c8d4.png" alt="Juice Monster Mango Loco can" loading="lazy"></div><div class="card-info"><span class="tag">Fan favorite · Juice Monster</span><h3>Mango Loco</h3><p>Juicy mango and fruit juice with the Monster Energy blend.</p><div class="price">Featured <small>*availability varies</small></div></div></article>
+      </div>
+      <div class="notice">
+        <strong>Project note:</strong> Flavor picks follow Monster’s official Fan Favorites section. The can visuals on this student project are CSS illustrations, not official product photography. Availability and ingredients can vary by country.
+      </div>
+    </section>
+<section class="section event-page" id="events">
+      <div class="section-heading"><small>Beyond the can</small><h2>Events &amp; Experiences</h2><p>Race weekends and live events bring fans close to the action.</p></div>
+      <div class="event-banner"><div><span class="tag">Live the moment</span><h3>From the grid to the grandstands</h3><p>Discover motorsport stories, event highlights and fan experiences from the Monster Energy world.</p><a class="hero-button" href="https://www.drinkmonster.com/en-us/events/" target="_blank" rel="noopener">See Monster event listings ↗</a></div><div class="event-orbit" aria-hidden="true"><span>LIVE</span><b>✦</b></div></div>
+      <p class="event-disclaimer">Event schedules, team partnerships and availability can change. Visit the linked organizers for current details.</p>
+    </section>
+
+    <section class="section" id="customize">
+      <div class="section-heading">
+        <small>Your design, your style</small>
+        <h2>Monster Can Studio</h2>
+        <p>Choose a can format, artwork style and flavour theme. Your preview updates using CSS only.</p>
+      </div>
+
+      <div class="customizer">
+        <div class="customizer-controls">
+          <h2 style="color:#a5e632;">01 / Choose your can size</h2>
+          <p class="studio-copy">Select a can format and capacity.</p>
+
+          <div class="choice-grid size-grid">
+            <input type="radio" name="can-size" id="size100">
+            <label for="size100"><strong>100 ml</strong><span>Mini</span></label>
+            <input type="radio" name="can-size" id="size250">
+            <label for="size250"><strong>250 ml</strong><span>Slim</span></label>
+            <input type="radio" name="can-size" id="size330" checked>
+            <label for="size330"><strong>330 ml</strong><span>Standard</span></label>
+            <input type="radio" name="can-size" id="size440">
+            <label for="size440"><strong>440 ml</strong><span>Tall</span></label>
+            <input type="radio" name="can-size" id="size500">
+            <label for="size500"><strong>500 ml</strong><span>Large</span></label>
+          </div>
+
+          <h2 class="studio-subhead">02 / Choose your can shape</h2>
+          <div class="choice-grid shape-grid">
+            <input type="radio" name="can-shape" id="shape-standard" checked>
+            <label for="shape-standard">Standard</label>
+            <input type="radio" name="can-shape" id="shape-slim">
+            <label for="shape-slim">Slim</label>
+            <input type="radio" name="can-shape" id="shape-sleek">
+            <label for="shape-sleek">Sleek</label>
+          </div>
+
+          <h2 class="studio-subhead">03 / Pick a printed skin</h2>
+          <p class="studio-copy">These are preset artwork patterns, not plain colour fills.</p>
+          <div class="skin-picker">
+            <input type="radio" name="can-skin" id="skin-neon" checked>
+            <label class="skin-tile skin-neon" for="skin-neon"><span>Neon Circuit</span></label>
+            <input type="radio" name="can-skin" id="skin-graffiti">
+            <label class="skin-tile skin-graffiti" for="skin-graffiti"><span>Street Graffiti</span></label>
+            <input type="radio" name="can-skin" id="skin-camo">
+            <label class="skin-tile skin-camo" for="skin-camo"><span>Digital Camo</span></label>
+            <input type="radio" name="can-skin" id="skin-galaxy">
+            <label class="skin-tile skin-galaxy" for="skin-galaxy"><span>Galaxy</span></label>
+            <input type="radio" name="can-skin" id="skin-marble">
+            <label class="skin-tile skin-marble" for="skin-marble"><span>Liquid Marble</span></label>
+            <input type="radio" name="can-skin" id="skin-carbon">
+            <label class="skin-tile skin-carbon" for="skin-carbon"><span>Carbon Fibre</span></label>
+          </div>
+
+          <h2 class="studio-subhead">04 / Choose a flavour theme</h2>
+          <div class="choice-grid flavour-grid">
+            <input type="radio" name="flavour-theme" id="flavour-citrus" checked>
+            <label for="flavour-citrus">Citrus</label>
+            <input type="radio" name="flavour-theme" id="flavour-tropical">
+            <label for="flavour-tropical">Tropical</label>
+            <input type="radio" name="flavour-theme" id="flavour-berry">
+            <label for="flavour-berry">Berry</label>
+            <input type="radio" name="flavour-theme" id="flavour-mango">
+            <label for="flavour-mango">Mango</label>
+            <input type="radio" name="flavour-theme" id="flavour-watermelon">
+            <label for="flavour-watermelon">Watermelon</label>
+          </div>
+
+          <h2 class="studio-subhead">05 / Build a flavour concept</h2>
+          <p class="studio-copy">Choose ingredients to sketch a custom concept. Checkboxes select multiple options.</p>
+          <div class="ingredient-grid">
+            <label><input type="checkbox" checked> Carbonated water</label><label><input type="checkbox"> Sugar</label><label><input type="checkbox"> Zero-sugar sweetener</label><label><input type="checkbox"> Caffeine</label><label><input type="checkbox"> Taurine</label><label><input type="checkbox"> B vitamins</label><label><input type="checkbox"> L-carnitine</label><label><input type="checkbox"> Ginseng</label><label><input type="checkbox"> Guarana extract</label><label><input type="checkbox"> Fruit juice</label><label><input type="checkbox"> Natural flavour</label><label><input type="checkbox"> Caramel colour</label><label><input type="checkbox"> Phosphoric acid</label><label><input type="checkbox"> Citrus extract</label><label><input type="checkbox"> Electrolytes</label>
+          </div>
+          <label class="field-label" for="flavour-name">Name your flavour concept</label>
+          <input class="text-field" id="flavour-name" type="text" placeholder="e.g. Neon Mango Rush" maxlength="40">
+          <h2 class="studio-subhead">06 / Add your printed skin</h2>
+          <label class="upload-button" for="skin-upload">＋ Choose a skin image</label>
+          <input class="file-input" id="skin-upload" type="file" accept="image/*">
+          <p class="studio-copy">Your browser can choose an image, but HTML/CSS cannot apply the selected file to the animated can or save it.</p>
+          <div class="studio-note"><strong>CSS-only preview:</strong> Preset choices animate the can. Custom text, ingredient selections and the image picker are form controls; making their values redraw and persist on the can needs JavaScript. These concepts are not recipes or product claims. Check local labels for actual ingredients and caffeine.</div>
+        </div>
+
+        <div class="can-preview-wrap">
+          <div class="preview-label">LIVE CSS PREVIEW</div>
+          <div class="custom-can" aria-label="Decorative preview of a customised beverage can">
+            <div class="can-top"></div>
+            <div class="can-brand">M</div>
+            <div class="can-name">MONSTER</div>
+            <div class="can-flavour">CITRUS</div>
+            <div class="can-volume">330 ml</div>
+          </div>
+          <p class="custom-can-caption">Select options on the left to change this preview</p>
+          <div class="preview-legend">Illustrative can mock-up · Not a real product</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="about">
+        <div class="about-art" role="img" aria-label="Decorative energy drink cans and fruit illustration"><span>🥭</span><span class="about-can">M</span><span>🍊</span><span>🍓</span></div>
+        <div>
+          <h2>About Monster Energy</h2>
+          <p>Monster Energy is a beverage brand known for its bold visual identity and a wide range of drink flavours.</p>
+          <p>This page is a simple front-end project made with HTML and CSS. It demonstrates navigation, image layouts, cards, hover effects, colours and responsive design.</p>
+          <p><strong>Did you know?</strong> Different varieties can have different ingredients and caffeine amounts, so always read the product label.</p>
+        </div>
+      </div>
+      <div class="notice">
+        <strong>Health information:</strong> Energy drinks may contain substantial caffeine and are not recommended for children and teenagers.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made for a first-year CSE HTML &amp; CSS project | <span>MONSTER FLAVOUR GALLERY</span></p>
+  </footer>
+
+
+
+</body>
+</html>
